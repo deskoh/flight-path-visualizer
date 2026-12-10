@@ -21,8 +21,14 @@ npm run build        # type-check + production build with service worker → dis
 npm run test:e2e     # builds must exist; loads the app, goes offline, adds/edits/deletes legs
 ```
 
-`dist/` is a static site (relative paths), so it can be hosted anywhere, e.g. GitHub Pages.
+`dist/` is a static site (relative paths), so it can be hosted anywhere.
 The service worker only runs from `https://` or `localhost`.
+
+## Deploy
+
+`.github/workflows/deploy.yml` runs the unit tests and build on every push, and publishes `dist/`
+to GitHub Pages from the default branch. One-time setup: **Settings → Pages → Build and deployment →
+Source: GitHub Actions**. (Pages on a private repository needs a paid GitHub plan.)
 
 ## How it works
 
