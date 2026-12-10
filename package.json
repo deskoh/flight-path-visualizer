@@ -1,0 +1,38 @@
+{
+  "name": "flight-path-visualizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline PWA that shows a flight's great-circle route, sunrise/sunset along the way and which side of the cabin gets the sun.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "node e2e/offline.test.mjs",
+    "airports": "node scripts/build-airports.mjs",
+    "icons": "node scripts/build-icons.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "d3-geo": "^3.1.2",
+    "idb": "^8.0.4",
+    "luxon": "^3.7.2",
+    "preact": "^11.3.0",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/d3-geo": "^3.1.1",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.11",
+    "@types/topojson-client": "^3.1.5",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "world-atlas": "^2.0.2"
+  }
+}
